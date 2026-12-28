@@ -70,6 +70,15 @@ export const PROJECTS = [
     link: "#",
     linkLabel: "View Details",
   },
+  {
+    title: "E-Commerce Microservices Platform",
+    tag: "Java · Spring Boot · Spring Cloud · React · Docker",
+    desc: "A scalable e-commerce platform built using microservices architecture with API Gateway, Eureka Service Discovery, JWT authentication, seller management, product catalog, order processing, payment service, Kafka notifications, and Redis caching.",
+    image: "/projects/ecommerce_microservices.png",
+    accent: "#06b6d4",
+    link: "https://github.com/vinod881/ecommerce-microservices",
+    linkLabel: "View Code",
+  },
 ];
 
 export const SKILLS = [

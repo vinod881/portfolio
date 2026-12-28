@@ -191,6 +191,16 @@ const PROJECTS = [
     github: "https://github.com/vinod881/gram-vasati",
     demo: "https://github.com/vinod881/gram-vasati",
   },
+    {
+    title: "E-Commerce Microservices Platform",
+    tag: "Java · Spring Boot · Spring Cloud · Docker · Kafka",
+    desc: "A scalable backend microservices platform built with Spring Boot, API Gateway, Eureka Service Discovery, JWT security, Kafka messaging, Redis caching, and Docker deployment.",
+    longDesc: "A production-style microservices application developed using Java and Spring Boot. The system follows distributed architecture with API Gateway, Eureka Service Discovery, User Service, Product Service, Order Service, Payment Service, and Notification Service. It includes JWT authentication, Redis caching, Kafka-based communication, MySQL databases, and Docker containerization.",
+    image: "/projects/ecommerce_microservices.png",
+    accent: "#f97316",
+    github: "https://github.com/vinod881/E--commerce-microservices",
+    demo: "https://github.com/vinod881/E--commerce-microservices",
+  },
   {
     title: "Nutri-Vision AI Nutrition Tracker",
     tag: "React · TypeScript · Supabase · AI",
