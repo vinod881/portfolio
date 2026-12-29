@@ -202,6 +202,17 @@ const PROJECTS = [
     demo: "https://github.com/vinod881/E--commerce-microservices",
   },
   {
+   title: "BC Management System",
+   tag: "Java · Spring Boot · React · MySQL",
+   desc: "A business management platform for tracking BC groups, member payments, monthly collections, winner selection, reports, and WhatsApp reminders.",
+   longDesc:
+    "A production-ready BC (Business Collection) Management System built using Java Spring Boot and React. It enables administrators to manage BC groups, members, monthly collections, payment history, winner selection, reports, WhatsApp reminders, authentication, dashboards, audit logs, backups, and secure role-based access using a scalable full-stack architecture.",
+   image: "/projects/bc_management_system.png",
+   accent: "#14b8a6",
+   github: "https://github.com/vinod881/BC_Platform",
+   demo: "https://github.com/vinod881/BC_Platform",
+ },
+  {
     title: "Nutri-Vision AI Nutrition Tracker",
     tag: "React · TypeScript · Supabase · AI",
     desc: "An AI nutrition tracker with Recharts dashboards and serverless food analysis functions.",
